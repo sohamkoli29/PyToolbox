@@ -213,7 +213,7 @@ def main():
     """Main function with configuration"""
     
     # CONFIGURATION - Modify these values as needed
-    ROOT_FOLDER = "Medimapper"  # Change this to your target folder
+    ROOT_FOLDER = "{folder path}"  # Change this to your target folder
     OUTPUT_FILE = f"combined_code_{datetime.now().strftime('%Y%m%d_%H%M%S')}.txt"
     
     # Custom code extensions (optional - modify if needed)
